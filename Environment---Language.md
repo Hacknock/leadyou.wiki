@@ -11,4 +11,4 @@
         - node.js
 - Database
     - SQL
-        - mariaDB 
+        - mariaDB (MySQL)
