@@ -1,0 +1,14 @@
+- Front-end
+    - Language
+        - HTML
+        - javascript
+        - css
+    - Environment / Library
+- Back-end
+    - Language
+        - javascript
+    - Environment / Library
+        - node.js
+- Database
+    - SQL
+        - mariaDB 
