@@ -1,3 +1,5 @@
+https://github.com/Polymer/polymer  
+
 * version information (npm, webcomponents)  
 * attention (version information)  
 * Very simple example code. 
