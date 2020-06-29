@@ -22,11 +22,11 @@
 # 公開レポジトリのソースツリー
 
 github.com/repo  
- ├──setting.json  
- ├──script  
- │  └──sample.js // auto collectのvalueをとってくる。スクリプト入力はgithub-urlで固定。出力はtypeの型  
- └──custom-elements  
-    └──wrap-example-field.js // html template  
+  ├──setting.json  
+  ├──script  
+  │   └──sample.js // auto collectのvalueをとってくる。スクリプト入力はgithub-urlで固定。出力はtypeの型  
+  └──custom-elements  
+      └──wrap-example-field.js // html template
  
 
 
