@@ -19,6 +19,10 @@
       - kinds_of_file: string
   - child_content (optional)
 
+## 検討項目
+
+- valueが複数のとき、パラグラフにするか、リストにするか、タグにするか指定する方法が必要
+
 
 # 公開レポジトリのソースツリー
 
