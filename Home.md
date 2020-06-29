@@ -4,6 +4,7 @@
 - project_icon
 - sections
   - title: string
+  - hidden_title: boolean
   - required: boolean
   - multiple: boolean
   - script: string
