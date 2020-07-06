@@ -36,3 +36,22 @@ github.com/repo
 ``` 
 
 `┌ ┬ ┐├ ┼ ┤└ ┴ ┘ ─│`
+
+
+# scriptの仕様
+
+- 引数は[レポジトリのURL、認証のトークン、シクレットトークン]
+- 戻り値はtitleとvaluesを含めたオブジェクト
+- 中でGitHub APIにアクセスしたり、独自の何かエンジンを通していい感じに値を加工してtitleとvaluesのオブジェクトを生成する
+
+
+# フローチャート
+
+1. フロント[レポジトリのURLとAuto Fillの可否を入力する]
+2. バック[Auto Fillされたjsonを返す] ?url=github_url&autofill=trueに基づいてなんかやる
+　- レポジトリのURLとアプリのトークンとシークレットトークンを各スクリプトに渡してオブジェクトを作ってもらう
+　- Auto Fill jsonを生成する
+　- フロントに返す
+3. フロント[ユーザがフォームを入力してgenerateボタンを押す]
+　- GETリクエストする（contents.jsonをバックに渡す）
+4. バック[生成したreadme.mdを返す]
