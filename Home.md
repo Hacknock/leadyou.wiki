@@ -1,3 +1,10 @@
+# 命名規則
+
+- ファイル名: チェインケース
+- attribute class: チェインケース
+- attribute id: チェインケース
+- jsの変数関数: キャメルケース
+
 # setting.jsonに必要な項目
 
 - repository_url
