@@ -4,6 +4,7 @@
 - attribute class: チェインケース
 - attribute id: チェインケース
 - jsの変数関数: キャメルケース
+- jsonのキー： スネークケース
 
 # setting.jsonに必要な項目
 
