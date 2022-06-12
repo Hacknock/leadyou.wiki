@@ -9,5 +9,8 @@
 前回のコードを流用するので、後回し
 
 ## アプリケーション層
-
 ## データ層
+### MDB（MariaDB / MySQL）
+* struct {host, user, password, database string}: データベースに接続するための情報を格納する構造体
+* func Open() (bool, error): データベースに接続する。
+* func Close() (bool, error): データベースを切断する。
