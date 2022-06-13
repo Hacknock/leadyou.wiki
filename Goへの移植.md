@@ -9,6 +9,13 @@
 前回のコードを流用するので、後回し
 
 ## アプリケーション層
+### RecordLogFile
+* struct {level int, file_path string}: ログを記録するための必要情報。levelは記録するレベル（0~3）。0であれば全て記録。
+* func Error(mess string) (rec string, error): エラーを記録するための関数。レベル3。
+* func Warn(mess string) (rec string, error): 警告を記録するための関数。レベル2。
+* func Log(mess string) (rec string, error): ログを記録するための関数。レベル1。
+* func Debug(mess string) (rec string, error): デバッグ情報を記録するための関数。レベル0。
+
 ## データ層
 ### 型
 #### WhereParams
