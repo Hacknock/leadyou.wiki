@@ -1,4 +1,5 @@
 - [[Goへの移植]]
+  - [[RecordLogFile]]
 - 既存のREADME
   - [[react]]
   - [[polymer]]
