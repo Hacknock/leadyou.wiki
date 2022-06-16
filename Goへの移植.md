@@ -29,7 +29,7 @@ MariaDBに入っているレコードの情報
 * repo string: GitHubリポジトリ名
 * branch string: メインブランチ名
 
-### MonitorMemory
+### func MonitorMemory
 メモリの仕様状況をモニタリングして、記録する。
 
 ### MDB（MariaDB / MySQL）
