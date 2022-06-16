@@ -29,6 +29,9 @@ MariaDBに入っているレコードの情報
 * repo string: GitHubリポジトリ名
 * branch string: メインブランチ名
 
+### MonitorMemory
+メモリの仕様状況をモニタリングして、記録する。
+
 ### MDB（MariaDB / MySQL）
 * struct {host, user, password, database string}: データベースに接続するための情報を格納する構造体。
 * func Open() (bool, error): データベースに接続する。
