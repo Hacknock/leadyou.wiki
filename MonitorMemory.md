@@ -1,7 +1,12 @@
 # (func) MonitorMemory
 メモリの仕様状況をモニタリングして、記録する。
 
-## 仕様
+## メソッド内変数
+Path string: 保存する先のファイルパス
+File_name string: ファイル名
+
+## recMemory
+メモリの仕様状況をモニタリングして、記録する。
 
 ### 引数
 * disp bool: コンソールに出力するか。trueならする、falseならしない。
