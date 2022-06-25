@@ -32,7 +32,7 @@ MariaDBに入っているレコードの情報
 ### func [MonitorMemory](https://github.com/Hacknock/leadyou/wiki/MonitorMemory)
 メモリの仕様状況をモニタリングして、記録する。
 
-### MDB（MariaDB / MySQL）
+### [MDB（MariaDB / MySQL）](https://github.com/Hacknock/leadyou/wiki/MDB%EF%BC%88MariaDB---MySQL%EF%BC%89)
 * struct {host, user, password, database string}: データベースに接続するための情報を格納する構造体。
 * func Open() (bool, error): データベースに接続する。
 * func Close() (bool, error): データベースを切断する。
