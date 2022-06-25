@@ -1,7 +1,7 @@
 - [[Goへの移植]]
   - [[RecordLogFile]]
   - [[MonitorMemory]]
-  - [[MDB（MariaDB MySQL）]]
+  - [[MDB（MariaDB---MySQL）]]
 - 既存のREADME
   - [[react]]
   - [[polymer]]
