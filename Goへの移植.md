@@ -34,12 +34,12 @@ MariaDBに入っているレコードの情報
 
 ### [MDB（MariaDB / MySQL）](https://github.com/Hacknock/leadyou/wiki/MDB%EF%BC%88MariaDB---MySQL%EF%BC%89)
 * struct {host, user, password, database string}: データベースに接続するための情報を格納する構造体。
-* func Open() (bool, error): データベースに接続する。
-* func Close() (bool, error): データベースを切断する。
-* func DeleteRepo(p WhereParams) (bool, error): リポジトリ情報を削除する。
-* func InsertRepo(p WhereParams) (bool, error): リポジトリ情報を挿入する。
-* func UpdateRepo(p WhereParams) (bool, error): リポジトリ情報を更新する。
+* func Open() (error): データベースに接続する。
+* func Close() (error): データベースを切断する。
+* func DeleteRepo(p WhereParams) (error): リポジトリ情報を削除する。
+* func InsertRepo(p WhereParams) (error): リポジトリ情報を挿入する。
+* func UpdateRepo(p WhereParams) (error): リポジトリ情報を更新する。
 * func GetRepoInfo(p WhereParams) (info RepoInfo, error): リポジトリ情報を取得する。
-* func GetRepoBranchNull(limit int) (infos []RepoInfo, error): ブランチがnullなリポジトリを取得。
-* func GetRepoBranchNotNull(limit int) (infos []RepoInfo, error): ブランチがnullではないリポジトリを取得。
-* func UpdateDefaultBranch(p RepoInfo) (bool, error): デフォルトブランチを更新。
+* func GetRepoBranchNil(limit int) (infos []RepoInfo, error): ブランチがnilなリポジトリを取得。
+* func GetRepoBranchNotNil(limit int) (infos []RepoInfo, error): ブランチがnilではないリポジトリを取得。
+* func UpdateDefaultBranch(p RepoInfo) (error): デフォルトブランチを更新。
