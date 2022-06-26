@@ -35,7 +35,6 @@ MariaDBに入っているレコードの情報
 ### [MDB（MariaDB / MySQL）](https://github.com/Hacknock/leadyou/wiki/MDB%EF%BC%88MariaDB---MySQL%EF%BC%89)
 * struct {host, user, password, database string}: データベースに接続するための情報を格納する構造体。
 * func Open() (error): データベースに接続する。
-* func Close() (error): データベースを切断する。
 * func DeleteRepo(p WhereParams) (error): リポジトリ情報を削除する。
 * func InsertRepo(p WhereParams) (error): リポジトリ情報を挿入する。
 * func UpdateRepo(p WhereParams) (error): リポジトリ情報を更新する。
