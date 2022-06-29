@@ -42,3 +42,7 @@ MariaDBに入っているレコードの情報
 * func GetRepoBranchNil(limit int) (infos []RepoInfo, error): ブランチがnilなリポジトリを取得。
 * func GetRepoBranchNotNil(limit int) (infos []RepoInfo, error): ブランチがnilではないリポジトリを取得。
 * func UpdateDefaultBranch(p RepoInfo) (error): デフォルトブランチを更新。
+
+### [GitHubAPI]()
+* struct {token string}: GitHub APIに接続するために必要なトークン
+* func fetchReadme(p WhereParams) (branch string, error): READMEを確認して、メインブランチを取得？
