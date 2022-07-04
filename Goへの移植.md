@@ -16,6 +16,11 @@
 * func Log(mess string) (rec string, error): ログを記録するための関数。レベル1。
 * func Debug(mess string) (rec string, error): デバッグ情報を記録するための関数。レベル0。
 
+### UpdateCatalog
+* struct {}: 
+* func Update(limit int) error: カタログのアップデートをする。limitは更新する数。
+* func UpdateCatalogInfo(limit int) 
+
 ## データ層
 ### 型
 #### WhereParams
