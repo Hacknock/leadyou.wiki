@@ -19,7 +19,12 @@
 ### UpdateCatalog
 * struct {}: 
 * func Update(limit int) error: カタログのアップデートをする。limitは更新する数。
-* func UpdateCatalogInfo(limit int) 
+* func UpdateCatalogInfo(limit int): 作成されたリポジトリの情報をDBから取得し、デフォルトブランチをGitHubから取得する
+
+### func CustomScript
+
+### func ShowGeneratedTable
+作成されたREADMEの情報を取得する
 
 ## データ層
 ### 型
@@ -51,3 +56,6 @@ MariaDBに入っているレコードの情報
 ### [GitHubAPI]()
 * struct {token string}: GitHub APIに接続するために必要なトークン
 * func fetchReadme(p WhereParams) (branch string, error): READMEを確認して、メインブランチを取得？
+
+### [WebhookUpdateDB]()
+データベースのアップデートをWebhookでDiscordに伝える
