@@ -17,11 +17,23 @@
 * func Debug(mess string) (rec string, error): デバッグ情報を記録するための関数。レベル0。
 
 ### UpdateCatalog
-* struct {}: 
+カタログをアップデートするメソッド。
+* struct {limit int}: 更新する数のデフォルト値 
 * func Update(limit int) error: カタログのアップデートをする。limitは更新する数。
-* func UpdateCatalogInfo(limit int): 作成されたリポジトリの情報をDBから取得し、デフォルトブランチをGitHubから取得する
+* func UpdateCatalogInfo(limit int, token String): 作成されたリポジトリの情報をDBから取得し、デフォルトブランチをGitHubから取得する。
 
 ### func CustomScript
+custom scriptの取得及び実行
+
+### GetRepoData
+リポジトリのデータを取得するメソッド。
+* struct {limit int, token string}: 更新する数のデフォルト値、TOKENの登録（正しい値）
+* func GetValues(p WhereParams): formで利用するデータ（Badge, Contributorなど）を取得する。
+* func GetCount(): 作成されたREADMEの数を取得する。
+* func CountUp(p WhereParams): 指定されたリポジトリをDBに追加する。
+* func GetList(): 作成されたREADMEの一覧を取得する
+* func UpdateCatalog(token String, limit int): カタログをアップデートする。limitは更新する上限。
+* func ShowGeneratedTable(token String, limit int): 作成されたREADMEの一覧を取得する // GetListとダブっている（？）ので、削除
 
 ### func ShowGeneratedTable
 作成されたREADMEの情報を取得する
