@@ -35,9 +35,6 @@ custom scriptの取得及び実行
 * func UpdateCatalog(token String, limit int): カタログをアップデートする。limitは更新する上限。
 * func ShowGeneratedTable(token String, limit int): 作成されたREADMEの一覧を取得する // GetListとダブっている（？）ので、削除
 
-### func ShowGeneratedTable
-作成されたREADMEの情報を取得する
-
 ## データ層
 ### 型
 #### WhereParams
