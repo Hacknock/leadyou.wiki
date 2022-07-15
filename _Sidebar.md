@@ -2,6 +2,7 @@
   - [[RecordLogFile]]
   - [[MonitorMemory]]
   - [[MDB（MariaDB---MySQL）]]
+  - [[GetRepoData]]
 - 既存のREADME
   - [[react]]
   - [[polymer]]
