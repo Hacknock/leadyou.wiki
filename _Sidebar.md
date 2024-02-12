@@ -3,6 +3,7 @@
 - [[Markdown-Template]]
 - [[ユーザーのフィードバック|Users-Feedback]]
 - React版
+  - [[React版の方針|Plan]]
 - WebComponent版
   - [[Database-Schema]]
   - [[Environment---Language]]
