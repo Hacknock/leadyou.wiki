@@ -29,7 +29,7 @@
     - kindsOfFile (string[] | undefined): ファイル添付する際に許可するファイル形式
     - placeholder (string | undefined): 入力欄のプレースホルダー
     - maxLength (number | undefined): 入力欄の最大入力文字数
-  - script (string): Auto Fillする際に利用するスクリプトの指定
+  - script (string | undefined): Auto Fillする際に利用するスクリプトの指定
 
 # scriptの仕様
 
