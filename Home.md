@@ -1,3 +1,7 @@
+# GitHub Pagesのデプロイ
+
+`Actions > Deploy to GitHub Pages > Run workflow`を実行すると自動でビルドしてデプロイされる。
+
 # 命名規則
 
 - ファイル名/フォルダ名
